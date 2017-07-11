@@ -1,5 +1,4 @@
-Bem vindo a NotasTecnicasNFE wiki!
-
+Link Oficial Notas Técnicas NFE: http://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=tW+YMyk/50s=
 
 
 
