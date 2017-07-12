@@ -1,12 +1,12 @@
 Relação extraída do site http://www.nfe.fazenda.gov.br/portal/ > Documentos > Schemas XML em 12/07/2017 16:35
 `
 ### VERSÕES OFICIAIS (em uso)
-Esquemas XML NF-e - Pacote de Liberação No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.20) (02/06/2017) (ZIP)
-Esquemas XML NF-e - Pacote de Liberação Evento de Averbação v1.00 (29/05/2017) (ZIP)
-Esquemas XML NF-e - Pacote de Liberação No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.10) (10/04/2017) (ZIP)
-Esquemas XML NF-e - Pacote de Liberação Distribuição de DF-e v1.02 (Atualizado em 25/10/16) (ZIP)
-Esquemas XML NF-e - Pacote de Liberação No. 8i2 (CFOP EXTERNO) (13/04/2016) (ZIP)
-Esquemas XML NF-e - Pacote de Liberação No. 8i1 (CFOP EXTERNO) (22/03/2016) (ZIP)
+* Esquemas XML NF-e - Pacote de Liberação No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.20) (02/06/2017) (ZIP)
+* Esquemas XML NF-e - Pacote de Liberação Evento de Averbação v1.00 (29/05/2017) (ZIP)
+* Esquemas XML NF-e - Pacote de Liberação No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.10) (10/04/2017) (ZIP)
+* Esquemas XML NF-e - Pacote de Liberação Distribuição de DF-e v1.02 (Atualizado em 25/10/16) (ZIP)
+* Esquemas XML NF-e - Pacote de Liberação No. 8i2 (CFOP EXTERNO) (13/04/2016) (ZIP)
+* Esquemas XML NF-e - Pacote de Liberação No. 8i1 (CFOP EXTERNO) (22/03/2016) (ZIP)
 Esquemas XML NF-e - Pacote de Liberação No. 8i (CFOP NOVO) (22/03/2016) (ZIP)
 Esquemas XML NF-e - Pacote de Liberação No. 8h2 (17/12/2015) (ZIP)
 Esquemas XML NF-e - Pacote de Liberação Evento Suframa Vistoria v1.01 (25/11/2015) (ZIP)
