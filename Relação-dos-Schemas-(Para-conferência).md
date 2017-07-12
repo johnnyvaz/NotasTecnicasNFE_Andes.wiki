@@ -1,5 +1,5 @@
 Relação extraída do site http://www.nfe.fazenda.gov.br/portal/ > Documentos > Schemas XML em 12/07/2017 16:35
-
+`
 ### VERSÕES OFICIAIS (em uso)
 Esquemas XML NF-e - Pacote de Liberação No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.20) (02/06/2017) (ZIP)
 Esquemas XML NF-e - Pacote de Liberação Evento de Averbação v1.00 (29/05/2017) (ZIP)
@@ -75,4 +75,4 @@ Esquemas XML NF-e - Pacote de Liberação No. 5a(01/11/07) (ZIP)
 ### Pacote de liberação No. 5a (10/07/2007) (ZIP) 
 Esquemas XML NF-e - Pacote de Liberação No. 4 (29/11/06) (ZIP) 
 Esquemas XML NF-e - Pacote de Liberação No. 3a (26/05/06) (ZIP) 
-Esquemas XML NF-e - Pacote de Liberação No. 2 (08/05/06) (ZIP) 
+Esquemas XML NF-e - Pacote de Liberação No. 2 (08/05/06) (ZIP) `
