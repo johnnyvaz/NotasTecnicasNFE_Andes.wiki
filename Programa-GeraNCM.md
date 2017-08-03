@@ -10,7 +10,9 @@ link: https://www35.receita.fazenda.gov.br/tabaduaneiras-web/private/pages/subIt
 deve-se gerar os arquivos: CapituloNcm.csv, ItemNcm.csv, PosicaoNcm.csv, SubItemNcm.csv, SubPosicao1Ncm.csv, SubPosicao2Ncm.csv
 a estrutura desta tabela deve ser da seguinte maneira:
 `Código,,Descrição
+
 01,Animais vivos,
+
 0101,"Cavalos, asininos e muares, vivos.",`
 
 2. CSV NCM Alíquota;
