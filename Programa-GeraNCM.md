@@ -9,10 +9,12 @@ Este arquivo contém os nomes dos capítulos e subcapítulos da tabela de NCM (T
 link: https://www35.receita.fazenda.gov.br/tabaduaneiras-web/private/pages/subItemNcm_listar.jsf
 deve-se gerar os arquivos: CapituloNcm.csv, ItemNcm.csv, PosicaoNcm.csv, SubItemNcm.csv, SubPosicao1Ncm.csv, SubPosicao2Ncm.csv
 a estrutura desta tabela deve ser da seguinte maneira:
-<code>Código,,Descrição
+<code>
+Código,,Descrição
 01,Animais vivos,
-0101,"Cavalos, asininos e muares, vivos.",`
-2. CSV NCM Alíquota;
+0101,"Cavalos, asininos e muares, vivos.",
 </code>
+2. CSV NCM Alíquota;
+
 3. CSV Unidade Mercosul;
 
